@@ -1,0 +1,6 @@
+say "Testing Errors"
+# say x
+my y is 10 plus "hello"
+ask number "Enter a number"
+z is 10
+say "Done"

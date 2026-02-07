@@ -1,0 +1,43 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00e5ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00acc1;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#26c6da;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0097a7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Main dark background (optional, Eazy often runs on dark terms) -->
+  <rect width="200" height="200" rx="30" fill="#1a1a1a" />
+  
+  <!-- Interlocking E-style shapes inspired by the user's image -->
+  <!-- Top Shape -->
+  <path d="M 60 70 
+           C 60 40, 140 40, 140 70 
+           C 140 100, 110 100, 110 100 
+           L 110 85 
+           C 110 85, 125 85, 125 70 
+           C 125 55, 75 55, 75 70 
+           C 75 85, 100 85, 100 115 
+           L 100 130 
+           C 100 130, 60 130, 60 100 
+           Z" fill="url(#tealGrad)" />
+           
+  <!-- Bottom Shape (Interlocked) -->
+  <path d="M 140 130 
+           C 140 160, 60 160, 60 130 
+           C 60 100, 90 100, 90 100 
+           L 90 115 
+           C 90 115, 75 115, 75 130 
+           C 75 145, 125 145, 125 130 
+           C 125 115, 100 115, 100 85 
+           L 100 70 
+           C 100 70, 140 70, 140 100 
+           Z" fill="url(#cyanGrad)" />
+           
+  <!-- Eyes/Connection Points for that Python feel -->
+  <circle cx="85" cy="65" r="5" fill="#1a1a1a" />
+  <circle cx="115" cy="135" r="5" fill="#1a1a1a" />
+</svg>

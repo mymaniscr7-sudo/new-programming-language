@@ -1,0 +1,17 @@
+say "Testing Built-in Functions"
+
+# Test random
+say "Here are 3 random numbers:"
+my num1 is random
+say num1
+
+my num2 is random
+say num2
+
+my num3 is random
+say num3
+
+# Test random in expressions
+say "Random plus 10 is" random plus 10
+
+say "All tests complete!"

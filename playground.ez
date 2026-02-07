@@ -1,0 +1,21 @@
+say "Welcome to the Eazy Life Program!"
+
+ask name "What is your name?"
+say "Nice to meet you" name
+
+ask age "How old are you?"
+say "So you are" age "years old"
+
+my next_age is age plus 1
+say "Next year you will be" next_age
+
+my lucky is age times 2
+say "Your lucky number is" lucky
+
+say "Let me do some math for fun"
+my a is 7
+my b is 6
+say "7 times 6 is" a times b
+
+say "Thanks for trying Eazy!"
+say "Goodbye" name

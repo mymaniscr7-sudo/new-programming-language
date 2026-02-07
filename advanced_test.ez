@@ -1,0 +1,31 @@
+say "=== Eazy Advanced Test (Phase 7) ==="
+
+say "1. Testing Else Clause"
+my age is 15
+if age at least 18 then
+    say "You are an adult"
+else
+    say "You are NOT an adult"
+end
+
+say ""
+say "2. Testing While Loop & Comparisons"
+my x is 1
+while x less or equal to 5 do
+    say "Number:" x
+    x is x plus 1
+end
+
+say ""
+say "3. Testing Different From"
+my secret is "apple"
+my guess is "orange"
+
+if guess different from secret then
+    say "Safe! Guess is DIFFERENT FROM secret."
+else
+    say "Error! Guess should be different."
+end
+
+say ""
+say "=== Phase 7 Tests Complete ==="
